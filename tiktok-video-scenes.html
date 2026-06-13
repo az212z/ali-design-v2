@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ali.design Video Scenes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=IBM+Plex+Sans+Arabic:wght@500;600;700;800&family=Space+Grotesk:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        width: 1080px;
+        height: 1920px;
+        margin: 0;
+        overflow: hidden;
+        color: #fff;
+        background:
+          linear-gradient(90deg, rgba(255,255,255,.055) 1px, transparent 1px),
+          linear-gradient(0deg, rgba(255,255,255,.045) 1px, transparent 1px),
+          radial-gradient(circle at 20% 16%, rgba(37,99,235,.34), transparent 32%),
+          #06111f;
+        background-size: 72px 72px, 72px 72px, auto, auto;
+        font-family: "IBM Plex Sans Arabic", system-ui, sans-serif;
+      }
+      .scene {
+        width: 1080px;
+        height: 1920px;
+        position: relative;
+        padding: 74px 72px 68px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 70px;
+      }
+      .wordmark {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        direction: ltr;
+        font: 700 40px/1 "Space Grotesk", sans-serif;
+      }
+      .wordmark img {
+        width: 88px;
+        height: 88px;
+        border-radius: 50%;
+        border: 1px solid rgba(255,255,255,.28);
+      }
+      .tag {
+        padding: 13px 20px;
+        border: 1px solid rgba(255,255,255,.24);
+        border-radius: 8px;
+        color: #d9ff62;
+        font-size: 26px;
+        font-weight: 800;
+      }
+      h1 {
+        margin: 0;
+        max-width: 920px;
+        font-size: 104px;
+        line-height: 1.08;
+        letter-spacing: 0;
+      }
+      h1 .latin {
+        color: #7ca3ff;
+        direction: ltr;
+        display: block;
+        font-family: "Archivo", sans-serif;
+      }
+      .lead {
+        width: 870px;
+        margin: 28px 0 0;
+        color: rgba(255,255,255,.72);
+        font-size: 34px;
+        line-height: 1.65;
+      }
+      .offer {
+        display: inline-grid;
+        gap: 8px;
+        margin-top: 42px;
+        padding: 22px 28px;
+        border: 1px solid rgba(217,255,98,.36);
+        border-radius: 8px;
+        background: rgba(217,255,98,.09);
+      }
+      .offer strong {
+        color: #d9ff62;
+        font-size: 42px;
+      }
+      .offer span {
+        color: rgba(255,255,255,.76);
+        font-size: 28px;
+      }
+      .shots {
+        position: relative;
+        height: 690px;
+        margin-top: 74px;
+      }
+      .shot {
+        position: absolute;
+        overflow: hidden;
+        margin: 0;
+        border-radius: 8px;
+        border: 1px solid rgba(255,255,255,.22);
+        box-shadow: 0 30px 100px rgba(0,0,0,.44);
+        background: #111;
+      }
+      .shot::before {
+        content: "";
+        display: block;
+        height: 28px;
+        background:
+          radial-gradient(circle at 18px 14px, #ff6b65 0 5px, transparent 6px),
+          radial-gradient(circle at 38px 14px, #ffd166 0 5px, transparent 6px),
+          radial-gradient(circle at 58px 14px, #5fd46f 0 5px, transparent 6px),
+          #101724;
+      }
+      .shot img {
+        width: 100%;
+        height: calc(100% - 28px);
+        object-fit: cover;
+        object-position: top;
+      }
+      .s-main { width: 690px; height: 505px; right: 0; top: 52px; z-index: 4; transform: rotate(-2deg); }
+      .s-left { width: 540px; height: 430px; left: 0; top: 0; z-index: 2; transform: rotate(4deg); opacity: .88; }
+      .s-phone { width: 410px; height: 560px; left: 110px; bottom: 0; z-index: 5; transform: rotate(-3deg); }
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+        margin-top: 72px;
+      }
+      .stats div {
+        border-top: 1px solid rgba(255,255,255,.18);
+        padding-top: 28px;
+      }
+      .stats strong {
+        display: block;
+        color: #d9ff62;
+        font: 700 76px/1 "Space Grotesk", sans-serif;
+      }
+      .stats span {
+        color: rgba(255,255,255,.74);
+        font-size: 28px;
+      }
+      .tiles {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+        margin-top: 72px;
+      }
+      .tile {
+        min-height: 214px;
+        padding: 26px;
+        border: 1px solid rgba(255,255,255,.18);
+        border-radius: 8px;
+        background: rgba(255,255,255,.06);
+      }
+      .tile b {
+        color: #d9ff62;
+        font-size: 32px;
+      }
+      .tile p {
+        margin: 12px 0 0;
+        color: rgba(255,255,255,.72);
+        font-size: 26px;
+        line-height: 1.5;
+      }
+      .process {
+        display: grid;
+        gap: 20px;
+        margin-top: 76px;
+      }
+      .step {
+        display: grid;
+        grid-template-columns: 92px 1fr;
+        gap: 24px;
+        align-items: center;
+        padding: 24px;
+        border: 1px solid rgba(255,255,255,.18);
+        border-radius: 8px;
+        background: rgba(255,255,255,.055);
+      }
+      .step span {
+        color: #d9ff62;
+        font: 700 44px/1 "Space Grotesk", sans-serif;
+      }
+      .step b {
+        display: block;
+        font-size: 34px;
+      }
+      .step p {
+        margin: 8px 0 0;
+        color: rgba(255,255,255,.72);
+        font-size: 25px;
+      }
+      .closing {
+        position: absolute;
+        left: 72px;
+        right: 72px;
+        bottom: 76px;
+        display: grid;
+        gap: 22px;
+        padding-top: 34px;
+        border-top: 1px solid rgba(255,255,255,.16);
+      }
+      .closing b {
+        font-size: 54px;
+      }
+      .closing span {
+        color: #7ca3ff;
+        direction: ltr;
+        font: 700 50px/1 "Space Grotesk", sans-serif;
+      }
+      .accent {
+        position: absolute;
+        left: -170px;
+        bottom: 180px;
+        width: 420px;
+        height: 420px;
+        border: 1px solid rgba(124,163,255,.22);
+        transform: rotate(24deg);
+      }
+    </style>
+  </head>
+  <body>
+    <main id="scene" class="scene"></main>
+    <script>
+      const scenes = {
+        1: `
+          <div class="brand"><div class="wordmark"><img src="assets/ali-logo.webp" alt="">Ali.design</div><div class="tag">عرض خاص</div></div>
+          <h1>شاهد موقعك <span class="latin">before paying</span></h1>
+          <p class="lead">نصمم لك معاينة أولية لتراها بنفسك. إذا اقتنعت، نكمل الإطلاق.</p>
+          <div class="offer"><strong>بدون مخاطرة</strong><span>قرارك يكون بعد ما تشوف النتيجة.</span></div>
+          <section class="shots"><figure class="shot s-main"><img src="assets/screens/25grams-cafe.webp"></figure><figure class="shot s-left"><img src="assets/screens/calma-spa.webp"></figure><figure class="shot s-phone"><img src="assets/screens/salon-saas.webp"></figure></section>
+        `,
+        2: `
+          <div class="brand"><div class="wordmark"><img src="assets/ali-logo.webp" alt="">Ali.design</div><div class="tag">إثبات أعمال</div></div>
+          <h1>مشاريع منشورة <span class="latin">not templates</span></h1>
+          <p class="lead">بورتفوليو واسع من مواقع فعلية للكافيهات، الصالونات، المكاتب الهندسية، المتاجر، والمنتجات الرقمية.</p>
+          <section class="stats"><div><strong>133+</strong><span>مشروع عام</span></div><div><strong>18+</strong><span>لقطة فعلية</span></div><div><strong>15+</strong><span>قطاع أعمال</span></div></section>
+          <section class="shots"><figure class="shot s-main"><img src="assets/screens/oio-spa.webp"></figure><figure class="shot s-left"><img src="assets/screens/wajd-paper.webp"></figure><figure class="shot s-phone"><img src="assets/screens/anmat-engineering.webp"></figure></section>
+        `,
+        3: `
+          <div class="brand"><div class="wordmark"><img src="assets/ali-logo.webp" alt="">Ali.design</div><div class="tag">لكل نشاط أسلوب</div></div>
+          <h1>موقع يشبه مشروعك <span class="latin">and sells it</span></h1>
+          <p class="lead">نرتب الصور، الكلام، الخدمات، والدعوة للتواصل حتى يفهم العميل قيمتك بسرعة.</p>
+          <div class="tiles"><div class="tile"><b>كافيهات ومطاعم</b><p>أجواء، منيو، موقع، واتساب.</p></div><div class="tile"><b>سبا وصالونات</b><p>خدمات، أسعار، حجز، ثقة.</p></div><div class="tile"><b>هندسة وديكور</b><p>خدمات، معرض، خرائط، عملاء.</p></div><div class="tile"><b>منتجات رقمية</b><p>واجهة SaaS وتجربة استخدام.</p></div></div>
+          <div class="accent"></div>
+        `,
+        4: `
+          <div class="brand"><div class="wordmark"><img src="assets/ali-logo.webp" alt="">Ali.design</div><div class="tag">طريقة العمل</div></div>
+          <h1>من ملفاتك إلى رابط جاهز</h1>
+          <p class="lead">عملية واضحة وسريعة: نفهم النشاط، نرتب المحتوى، نبني التجربة، ونفحصها قبل التسليم.</p>
+          <section class="process"><div class="step"><span>01</span><div><b>نجمع الصور والمعلومات</b><p>بدون اختراع، نبدأ من حقيقة مشروعك.</p></div></div><div class="step"><span>02</span><div><b>نصمم معاينة أولية</b><p>تشوف الموقع قبل الدفع وتقرر.</p></div></div><div class="step"><span>03</span><div><b>نطلق الرابط</b><p>موقع سريع، متجاوب، وجاهز للإرسال.</p></div></div></section>
+        `,
+        5: `
+          <div class="brand"><div class="wordmark"><img src="assets/ali-logo.webp" alt="">Ali.design</div><div class="tag">ابدأ الآن</div></div>
+          <h1>جاهز تشوف موقعك قبل الدفع؟</h1>
+          <p class="lead">أرسل اسم مشروعك وصوره. نجهز معاينة أولية، ثم تكمل فقط إذا أعجبتك النتيجة.</p>
+          <section class="shots"><figure class="shot s-main"><img src="assets/screens/velvet-chocolate.webp"></figure><figure class="shot s-left"><img src="assets/screens/nola-restaurant.webp"></figure><figure class="shot s-phone"><img src="assets/screens/fiorn-decor.webp"></figure></section>
+          <div class="closing"><b>شاهد البورتفوليو الكامل</b><span>@ali.design02</span></div>
+        `,
+      };
+      const scene = new URLSearchParams(location.search).get("scene") || "1";
+      document.getElementById("scene").innerHTML = scenes[scene];
+    </script>
+  </body>
+</html>

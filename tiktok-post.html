@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ali.design TikTok Post</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=IBM+Plex+Sans+Arabic:wght@500;600;700&family=Space+Grotesk:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        color: #fff;
+        background:
+          linear-gradient(90deg, rgba(255,255,255,.055) 1px, transparent 1px),
+          linear-gradient(0deg, rgba(255,255,255,.045) 1px, transparent 1px),
+          #06111f;
+        background-size: 72px 72px;
+        font-family: "IBM Plex Sans Arabic", system-ui, sans-serif;
+      }
+      .poster {
+        width: 1080px;
+        height: 1920px;
+        padding: 72px 72px 64px;
+        position: relative;
+      }
+      .top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        direction: ltr;
+        font-family: "Space Grotesk", sans-serif;
+        font-size: 42px;
+        font-weight: 700;
+      }
+      .brand img {
+        width: 92px;
+        height: 92px;
+        border-radius: 50%;
+        border: 1px solid rgba(255,255,255,.26);
+      }
+      .tag {
+        padding: 14px 22px;
+        border: 1px solid rgba(255,255,255,.22);
+        border-radius: 8px;
+        color: #d9ff62;
+        font-weight: 700;
+        font-size: 26px;
+      }
+      h1 {
+        margin: 115px 0 18px;
+        font-size: 104px;
+        line-height: 1.06;
+        letter-spacing: 0;
+      }
+      h1 span {
+        display: block;
+        color: #7ca3ff;
+        font-family: "Archivo", sans-serif;
+        direction: ltr;
+        text-align: right;
+      }
+      .lead {
+        width: 850px;
+        margin: 0;
+        color: rgba(255,255,255,.72);
+        font-size: 34px;
+        line-height: 1.65;
+      }
+      .offer {
+        display: inline-grid;
+        gap: 6px;
+        margin-top: 34px;
+        padding: 18px 24px;
+        border: 1px solid rgba(217,255,98,.34);
+        border-radius: 8px;
+        background: rgba(217,255,98,.08);
+      }
+      .offer strong {
+        color: #d9ff62;
+        font-size: 34px;
+      }
+      .offer span {
+        color: rgba(255,255,255,.74);
+        font-size: 25px;
+      }
+      .stack {
+        position: relative;
+        height: 710px;
+        margin-top: 84px;
+      }
+      .shot {
+        position: absolute;
+        overflow: hidden;
+        border-radius: 8px;
+        border: 1px solid rgba(255,255,255,.22);
+        box-shadow: 0 30px 100px rgba(0,0,0,.42);
+        background: #111;
+      }
+      .shot::before {
+        content: "";
+        display: block;
+        height: 28px;
+        background:
+          radial-gradient(circle at 18px 14px, #ff6b65 0 5px, transparent 6px),
+          radial-gradient(circle at 38px 14px, #ffd166 0 5px, transparent 6px),
+          radial-gradient(circle at 58px 14px, #5fd46f 0 5px, transparent 6px),
+          #101724;
+      }
+      .shot img {
+        width: 100%;
+        height: calc(100% - 28px);
+        object-fit: cover;
+        object-position: top;
+      }
+      .s1 { width: 680px; height: 500px; right: 20px; top: 40px; transform: rotate(-3deg); z-index: 3; }
+      .s2 { width: 560px; height: 420px; left: 10px; top: 0; transform: rotate(4deg); z-index: 1; opacity: .86; }
+      .s3 { width: 430px; height: 560px; left: 86px; bottom: 0; transform: rotate(-2deg); z-index: 4; }
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+        margin-top: 56px;
+      }
+      .stats div {
+        padding-top: 24px;
+        border-top: 1px solid rgba(255,255,255,.18);
+      }
+      .stats strong {
+        display: block;
+        color: #d9ff62;
+        font: 700 66px/1 "Space Grotesk", sans-serif;
+      }
+      .stats span {
+        color: rgba(255,255,255,.72);
+        font-size: 27px;
+      }
+      .cta {
+        position: absolute;
+        left: 72px;
+        right: 72px;
+        bottom: 70px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-top: 34px;
+        border-top: 1px solid rgba(255,255,255,.14);
+      }
+      .cta b {
+        font-size: 40px;
+      }
+      .cta span {
+        color: #7ca3ff;
+        font: 700 38px/1 "Space Grotesk", sans-serif;
+        direction: ltr;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="poster">
+      <div class="top">
+        <div class="brand">
+          <img src="assets/ali-logo.webp" alt="" />
+          Ali.design
+        </div>
+        <div class="tag">مواقع عربية احترافية</div>
+      </div>
+      <h1>
+        مشروعك يحتاج موقع
+        <span>client-ready</span>
+      </h1>
+      <p class="lead">
+        من صور ومعلومات بسيطة إلى موقع منشور يعرض الخدمة، يقنع العميل، ويختصر طريق التواصل.
+      </p>
+      <div class="offer">
+        <strong>شاهد موقعك قبل الدفع</strong>
+        <span>نصمم معاينة أولية، وإذا اقتنعت نكمل الإطلاق.</span>
+      </div>
+      <section class="stack" aria-label="لقطات مشاريع">
+        <figure class="shot s1"><img src="assets/screens/25grams-cafe.webp" alt="" /></figure>
+        <figure class="shot s2"><img src="assets/screens/calma-spa.webp" alt="" /></figure>
+        <figure class="shot s3"><img src="assets/screens/salon-saas.webp" alt="" /></figure>
+      </section>
+      <section class="stats">
+        <div><strong>133+</strong><span>مشروع عام</span></div>
+        <div><strong>18+</strong><span>لقطة فعلية</span></div>
+        <div><strong>15+</strong><span>قطاع أعمال</span></div>
+      </section>
+      <div class="cta">
+        <b>شاهد البورتفوليو الكامل</b>
+        <span>@ali.design02</span>
+      </div>
+    </main>
+  </body>
+</html>
